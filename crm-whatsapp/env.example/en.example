@@ -1,0 +1,7 @@
+WHATSAPP_API_URL=https://api.360dialog.com/v1/messages
+WHATSAPP_API_TOKEN=ton_token
+DB_HOST=
+DB_USER=
+DB_PASSWORD=
+DB_NAME=
+REACT_APP_BACKEND_URL=http://localhost:3001
